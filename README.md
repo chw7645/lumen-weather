@@ -40,27 +40,27 @@
 ## 目录结构
 
 ```
-D:\Workspace\DouBaoWorkSpace\Lumen Weather\
-├─ lumen-weather/          源码项目（本目录）
+Lumen Weather/                 本地工作区（仓库外的工具链与产物目录不提交）
+├─ lumen-weather/              源码仓库（本目录）
 │  ├─ src/
-│  │  ├─ lib.rs            跨平台入口（桌面与 Android 共用）与命令注册
-│  │  ├─ main.rs           桌面入口
-│  │  ├─ weather.rs        MSN 天气抓取与解析
-│  │  ├─ extras.rs         补充数据（Open-Meteo 空气/延伸/气候常年值、MET Norway 月出月落）
-│  │  └─ places.rs         城市搜索与地图落点反查
-│  ├─ data/places.json     内置城市坐标库
-│  ├─ ui/                  页面骨架、样式、脚本、图标、本地字体与 Leaflet
-│  ├─ icons/               应用图标（png / ico / Android 各密度）
-│  ├─ capabilities/        Tauri 权限
-│  ├─ gen/android/         Tauri Android 工程（仅保留源码、签名与 Gradle 配置）
-│  ├─ build.ps1            Windows 一键构建脚本
-│  ├─ build-android.ps1    Android APK 一键构建脚本
+│  │  ├─ lib.rs               跨平台入口（桌面与 Android 共用）与命令注册
+│  │  ├─ main.rs              桌面入口
+│  │  ├─ weather.rs           MSN 天气抓取与解析
+│  │  ├─ extras.rs            补充数据（Open-Meteo 空气/延伸/气候常年值、MET Norway 月出月落）
+│  │  └─ places.rs            城市搜索与地图落点反查
+│  ├─ data/places.json        内置城市坐标库
+│  ├─ ui/                     页面骨架、样式、脚本、图标、本地字体与 Leaflet
+│  ├─ icons/                  应用图标（png / ico / Android 各密度）
+│  ├─ capabilities/           Tauri 权限
+│  ├─ gen/android/            Tauri Android 工程（仅保留源码与 Gradle 配置）
+│  ├─ build.ps1               Windows 一键构建脚本
+│  ├─ build-android.ps1       Android APK 一键构建脚本
 │  └─ tauri.conf.json
-├─ tools/                  构建工具链（Rust GNU、binutils、JDK 17、Android SDK/NDK、tauri-cli、gradle-dist）
-├─ build/                  构建缓存与中间产物（首次构建自动生成，可随时删除）
+├─ tools/                     本地构建工具链（不提交；Rust GNU、JDK、Android SDK/NDK 等）
+├─ build/                     构建缓存与中间产物（首次构建自动生成，可随时删除）
 └─ release/
-   ├─ windows/             Lumen Weather.exe + WebView2Loader.dll + 使用说明.txt
-   └─ android/             Lumen Weather.apk + Android 使用说明.txt
+   ├─ windows/                Lumen Weather.exe + WebView2Loader.dll + 使用说明.txt
+   └─ android/                Lumen Weather.apk + Android 使用说明.txt
 ```
 
 ## 构建

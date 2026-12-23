@@ -41,9 +41,9 @@ Copy-Item (Join-Path $out 'WebView2Loader.dll') (Join-Path $dst 'WebView2Loader.
 Copy-Item (Join-Path $PSScriptRoot '使用说明.txt') (Join-Path $dst '使用说明.txt') -Force
 Write-Host "已发布到 $dst"
 
-# 同步覆盖到用户日常使用的目录（存在时才写入）
-$userDir = 'D:\工具\Lumen Weather'
-if (Test-Path -LiteralPath $userDir) {
+# 可选：若设置了 LUMEN_SYNC_DIR 且目录存在，则把构建结果同步覆盖到该目录
+$userDir = $env:LUMEN_SYNC_DIR
+if ($userDir -and (Test-Path -LiteralPath $userDir)) {
   Copy-Item (Join-Path $out 'lumen-weather.exe') (Join-Path $userDir 'Lumen Weather.exe') -Force
   Copy-Item (Join-Path $out 'WebView2Loader.dll') (Join-Path $userDir 'WebView2Loader.dll') -Force
   Copy-Item (Join-Path $PSScriptRoot '使用说明.txt') (Join-Path $userDir '使用说明.txt') -Force
