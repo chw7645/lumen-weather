@@ -1,0 +1,29 @@
+name: Import source snapshot
+
+on:
+  push:
+    paths:
+      - 'source.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack snapshot
+        run: |
+          test -f source.zip
+          unzip -q -o source.zip -d .
+      - name: Commit unpacked source
+        run: |
+          rm -f source.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import Lumen Weather v2.0.0 source"
+          git push
