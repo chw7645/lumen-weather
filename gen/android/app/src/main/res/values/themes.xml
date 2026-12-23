@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- DayNight：让 WebView 的 prefers-color-scheme 能正确反映系统深浅色；
+         应用内实际主题仍由前端三档（跟随系统 / 浅色 / 深色）控制。 -->
+    <style name="Theme.lumen_weather" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/ic_launcher_background</item>
+    </style>
+</resources>

@@ -1,0 +1,39 @@
+# ---- build output & caches ----
+/build/
+/target/
+dist/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# ---- local toolchains / release folders ----
+/tools/
+/.tools/
+/.build/
+/.recover/
+/Lumen Weather.apk
+
+# ---- Android generated / local files ----
+gen/android/.gradle/
+gen/android/.kotlin/
+gen/android/.tauri/
+gen/android/build/
+gen/android/app/build/
+gen/android/buildSrc/build/
+gen/android/local.properties
+gen/android/tauri.settings.gradle
+gen/android/tauri.build.gradle.kts
+gen/android/tauri.properties
+gen/android/app/src/main/jniLibs/**/*.so
+gen/android/app/src/main/assets/tauri.conf.json
+gen/android/app/src/main/**/generated/
+
+# ---- signing secrets: NEVER commit ----
+gen/android/keystore/
+gen/android/keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties

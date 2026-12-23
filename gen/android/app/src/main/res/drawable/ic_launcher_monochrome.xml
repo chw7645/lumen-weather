@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 单色自适应图标：暖纸底上的太阳 + 云，用于 Android 13+ 主题图标 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M41,45a11,11 0 1,0 22,0a11,11 0 1,0 -22,0"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M52,25L52,30 M52,60L52,64 M32,45L37,45 M67,45L72,45 M37.8,31.8L41.5,35.5 M62.5,56.2L66.2,59.9 M66.2,31.8L62.5,35.5 M41.5,56.2L37.8,59.9"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M48,72L75,72A8.5,8.5 0 0,0 75,55A11.5,11.5 0 0,0 53.5,52A8.2,8.2 0 0,0 48,72Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+</vector>
